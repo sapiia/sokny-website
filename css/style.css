@@ -1,0 +1,515 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.5;
+}
+body{
+    height: 500vh;
+    background-color: gray;
+}
+
+/* header */
+
+.header-container{
+    height: 11vh;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+}
+.header-left{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 15vh;
+
+}
+.header-text{
+    font-size: 35px;
+    color: rgb(185, 184, 184);
+}
+.header-right{
+    display: flex;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 15vh;
+    gap: 30px;
+}
+.header-right .home:hover{
+    height: 30px;
+    background-color: #e20de2;
+}
+.home{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 5vh;
+    width: 12vh;
+    background-color: white;
+    border-radius: 5px;
+}
+.every{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    height: 7vh;
+    width: 16vh;
+    color: white;
+    font-weight: bold;
+}
+.header-right .every:hover{
+    height: 7vh;
+    background-color: #e20de2;
+
+}
+    
+/* main */
+
+.main-container{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 100px;
+}
+.main-left{
+    background-color: black;
+    padding: 0px 50px 0px 50px;
+    height: 77vh;
+    width: 70vh;
+}
+.main-big{
+    font-size: 40px;
+    font-weight: bold;
+    color: white;
+    margin: 0px 0px 20px;
+}
+.A{
+    color: white;
+    margin: 0px 0px 30px;
+}
+.main-main{
+    display: flex;
+    flex-direction: column;
+}
+.main-icon1{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    margin: 0px 0px 20px;
+}
+.main-icon2{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    margin: 0px 0px 20px;
+}
+.main-icon3{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    margin: 0px 0px 20px;
+}
+.main-text{
+    margin-left: 10px;
+    color: white;
+}
+.main-right{
+    background-color: white;
+    padding: 30px;
+    height: 80vh;
+    width: 60vh;
+    border-radius: 30px;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+}
+.form-big{
+    display: flex;
+    gap: 50px;
+}
+.form-one{
+    height: 17vh;
+    display: flex;
+    flex-direction: column;
+    margin: 0px 0px 30px;
+}
+.form-one input[type="text"]{
+    height: 8vh;
+    width: 200px;
+    border-radius: 60px;
+    box-shadow: 0px 1px 4px 0px rgba(0, 0, 0, 0.2), 0 2px 20px 0 rgba(0, 0, 0, 0.10);
+    border: none;
+    margin: 8px 0px 0px;
+    text-align: center;
+    font-size: 15px;
+}
+.form-one input:hover{
+    background-color: #f1efef;
+}
+
+
+.form-one label{
+    font-weight: bold;
+}
+.get-end{
+    height: 9vh;
+    width: 45vh;
+    background-color: rgb(228, 31, 47);
+    border-radius: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.get-end:hover{
+    background-color: #e20de2;
+}
+.start{
+    color: white;
+    font-weight: bold;
+}
+
+/* head */
+
+.head-container{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 70vh;
+}
+.text-text{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 23vh;
+}
+.D{
+    font-size: 30px;
+    font-weight: bolder;
+}
+.head-head{
+    display: flex;
+    flex-direction: row;
+    padding: 0px 80px 0px 80px;
+    gap: 80px;
+
+}
+.head-head .body-one{
+    margin: 0px 0px 20px;
+    font-size: 20px;
+}
+
+/* book-one */
+
+.book-one{
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    height: 60vh;
+}
+.mobile{
+    font-weight: bold;
+    font-size: 25px;
+    margin: 10px 0px 10px;
+}
+
+/* book-two */
+
+.book-two{
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 150px;
+    background-color: white;
+}
+.big-talk{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.talk button{
+    background-color: rgb(223, 27, 27);
+    border: none;
+    height: 50px;
+    width: 140px;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    margin-right: 25px;
+}
+.book-two.cook-one.big-talk.talk button:hover{
+    height: 50px;
+    background-color: #e20de2;
+}
+.talk-one button{
+    background-color: white;
+    height: 50px;
+    width: 140px;
+    color: black;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 50px;
+    margin-top: 43px;
+}
+.team,
+.team-one{
+    font-size: 40px;
+    font-weight: bold;
+}
+.talk{
+    margin-top: 40px;
+}
+
+/* .book-three */
+
+.book-three{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 30px;
+    background-color: white;
+    height: 80vh;
+}
+.our,
+.our-one,
+.our-two,
+.our-three{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.our{
+    color: red;
+    margin: 0px 0px 15px;
+}
+.our-one{
+    font-size: 30px;
+    font-weight: bold;
+}
+.good-icon{
+    display: flex;
+    gap: 300px;
+    margin: 50px 0px 50px;
+}
+.number-one{
+    height: 20vh;
+    width: 20vh;
+    background-color: #d671df;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100px;
+}
+.O{
+    font-size: 60px;
+    font-weight: bold;
+}
+
+.good-down{
+    display: flex;
+    gap: 30px;
+}
+.food-one{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.do{
+    font-size: 25px;
+    font-weight: bold;
+    margin: 0px 0px 10px;
+}
+.book-four{
+    background-color: white;
+    height: 90vh;
+}
+.car-one{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.I{
+    font-size: 35px;
+    font-weight: bold;
+}
+.car-two{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.car-eight{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.hook{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.car-four{
+    height: 23vh;
+    width: 80vh;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0px 0px 30px;
+    border-radius: 30px;
+    overflow: hidden;
+    padding: 0px 0px 40px;
+    box-shadow: 0px 1px 8px 0px rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.10);
+
+}
+.car-four:hover{
+    background-color:#f8f7f7;
+}
+.dog-one{
+    font-size: 25px;
+    font-weight: bold;
+    margin-top: 29px;
+}
+.grid-big{
+    background-color: black;
+    padding: 50px 150px 50px 150px;
+    height: 70vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 20px;
+}
+.grid-one{
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px 0px 0px 50px;
+}
+.grid-one:hover{
+    background-color:#dbdee0;
+}
+.ut{
+    margin-top: 10px;
+}
+.T{
+    display: flex;
+    margin-left: 20px;
+    height: 50px;
+    width: 50px;
+    background-color: #ddd;
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+}
+.R{
+    font-size: 40px;
+}
+.why-is{
+    height: 60px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.Z{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* code-end */
+
+.nood{
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+    padding-top: 70px;
+}
+.apple-one{
+    height: 35vh;
+}
+.ban-one{
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+.ban-two{
+    margin-bottom: 18px;
+}
+.ban-three{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+}
+.W{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    height: 30px;
+    width: 65px;
+    background-color: black;
+    margin-left: 20px;
+    color: white;
+}
+.link-big{
+    background-color: white;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.poor{
+    background-color: white;
+    height: 15vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.poor-left{
+    display: flex;
+    margin-left: 60px;
+    gap: 20px;
+}
+.poor-right{
+    display: flex;
+    margin-right: 60px;
+    gap: 5px;
+    justify-content: center;
+    align-items: center;
+}
+.por-two{
+    height: 15px;
+    width: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    border: 1px solid black;
+}
+
+
+
+
+
+
